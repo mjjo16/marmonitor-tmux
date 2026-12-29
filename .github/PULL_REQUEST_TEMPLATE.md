@@ -15,6 +15,7 @@ Resolve #
 - [ ] Works when marmonitor is NOT installed (graceful fallback)
 - [ ] Custom `@marmonitor-*` options still work
 - [ ] README updated (if user-facing changes)
+- [ ] Policy decided → `docs/adr/`; rules or workflow changed → `AGENTS.md`·`docs/guide/` (delete if not applicable)
 
 ## Testing
 
