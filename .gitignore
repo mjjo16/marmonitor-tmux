@@ -2,3 +2,7 @@
 *.swp
 *.swo
 *~
+
+# Personal AI agent rules (see AGENTS.md)
+AGENTS.local.md
+CLAUDE.local.md

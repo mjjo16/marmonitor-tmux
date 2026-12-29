@@ -46,15 +46,17 @@ docs: update install instructions
 ## Branch Naming
 
 ```
-feature/{issue-number}
+feature/{issue-number}-{short-slug}
 ```
+
+`main` is what tpm installs, so every merge reaches users. Never push to `main` directly.
 
 ## Submitting Changes
 
 1. Fork the repository
-2. Create a feature branch: `git checkout -b feature/{issue-number}`
+2. Create a feature branch: `git checkout -b feature/{issue-number}-{short-slug}`
 3. Make your changes
-4. Test by sourcing in tmux: `tmux source-file marmonitor.tmux`
+4. Test on a throwaway tmux server: `tmux -S /tmp/mmt new-session -d && tmux -S /tmp/mmt run-shell "$PWD/marmonitor.tmux"`
 5. Commit following the conventions above
 6. Open a Pull Request against `main`
 
